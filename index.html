@@ -14,18 +14,18 @@
    MPA — MOVIMIENTO PANDILLAS DE LA AMISTAD
    Direccion: editorial, minimalista, formal — confianza para padres de familia.
    Sin iconos de terceros (evita fallos de carga): unicamente 2 simbolos SVG propios.
-   El fondo cambia suavemente, en tonos pastel, siguiendo los 7 colores del logo
-   (rojo, naranja, amarillo, verde, celeste, azul, morado) a medida que se recorre la pagina —
-   como luz pasando por un vitral.
+   Paleta viva: azul marino como color principal, sobre fondo blanco.
+   El fondo cambia muy sutilmente, casi imperceptible, siguiendo los 7 colores del logo
+   (rojo, naranja, amarillo, verde, celeste, azul, morado) a medida que se recorre la pagina.
    ============================================ */
 :root{
-  --cream:#F7F1E2;
+  --cream:#FFFFFF;
   --white:#FFFFFF;
-  --red:#8C1C1C;
-  --red-deep:#4A0E0E;
-  --ink:#201812;
+  --navy:#1B3B73;
+  --navy-deep:#0E2246;
+  --ink:#1A1D24;
   --gold:#A67C2E;
-  --hair: rgba(32,24,18,0.14);
+  --hair: rgba(26,29,36,0.12);
 }
 *,*::before,*::after{box-sizing:border-box;}
 *,*::before,*::after{border-radius:0 !important;}
@@ -37,7 +37,7 @@ body{
 h1,h2,h3{font-family:'Fraunces',serif;line-height:1.08;margin:0;font-weight:600;}
 .eyebrow{
   font-family:'JetBrains Mono',monospace;text-transform:uppercase;letter-spacing:2.2px;
-  font-size:0.7rem;color:var(--red);font-weight:700;display:inline-flex;align-items:center;gap:7px;
+  font-size:0.7rem;color:var(--navy);font-weight:700;display:inline-flex;align-items:center;gap:7px;
 }
 .icon{width:0.85em;height:0.85em;fill:currentColor;flex:none;}
 a{color:inherit;text-decoration:none;}
@@ -59,7 +59,7 @@ section{position:relative;padding:104px 0;scroll-margin-top:66px;}
 /* ---- links de texto (reemplazan botones con borde) ---- */
 .text-link{
   font-family:'JetBrains Mono',monospace;font-size:0.78rem;text-transform:uppercase;letter-spacing:0.5px;
-  font-weight:700;color:var(--red);border-bottom:1.5px solid var(--red);padding:6px 0 4px;
+  font-weight:700;color:var(--navy);border-bottom:1.5px solid var(--navy);padding:6px 0 4px;
   display:inline-flex;align-items:center;gap:8px;transition:opacity 0.2s ease;
 }
 .text-link:hover{opacity:0.65;}
@@ -68,7 +68,7 @@ section{position:relative;padding:104px 0;scroll-margin-top:66px;}
 /* ---- boton solido, minimal ---- */
 .btn{
   display:inline-flex;align-items:center;gap:9px;font-family:'JetBrains Mono',monospace;text-transform:uppercase;
-  font-size:0.76rem;font-weight:700;letter-spacing:0.5px;background:var(--red);color:var(--white);
+  font-size:0.76rem;font-weight:700;letter-spacing:0.5px;background:var(--navy);color:var(--white);
   border:none;padding:15px 28px;transition:opacity 0.2s ease;cursor:pointer;
 }
 .btn:hover{opacity:0.85;}
@@ -82,9 +82,9 @@ section{position:relative;padding:104px 0;scroll-margin-top:66px;}
 .nav-logo img{height:26px;width:auto;}
 .nav-links{display:flex;gap:22px;font-family:'JetBrains Mono',monospace;font-size:0.68rem;text-transform:uppercase;letter-spacing:0.5px;}
 .nav-links a{cursor:pointer;opacity:0.75;padding:4px 0;}
-.nav-links a:hover{opacity:1;color:var(--red);}
+.nav-links a:hover{opacity:1;color:var(--navy);}
 .nav-cta{font-family:'JetBrains Mono',monospace;font-size:0.68rem;text-transform:uppercase;font-weight:700;
-  color:var(--red);border-bottom:1.5px solid var(--red);padding-bottom:2px;}
+  color:var(--navy);border-bottom:1.5px solid var(--navy);padding-bottom:2px;}
 .nav-toggle{display:none;background:none;border:none;cursor:pointer;padding:4px;}
 .nav-toggle span{display:block;width:20px;height:2px;background:var(--ink);margin:4px 0;transition:transform 0.2s ease, opacity 0.2s ease;}
 .nav-toggle.open span:nth-child(1){transform:translateY(6px) rotate(45deg);}
@@ -104,13 +104,13 @@ section{position:relative;padding:104px 0;scroll-margin-top:66px;}
 .hero-mark{width:150px;margin-bottom:30px;filter:drop-shadow(0 14px 26px rgba(32,24,18,0.16));}
 .hero-mark img{width:100%;}
 .hero-title{font-size:clamp(2.2rem,7.4vw,4.6rem);color:var(--ink);letter-spacing:-0.5px;}
-.hero-title em{font-style:italic;color:var(--red);}
+.hero-title em{font-style:italic;color:var(--navy);}
 .hero-sub{font-family:'JetBrains Mono',monospace;margin-top:18px;font-size:clamp(0.82rem,1.8vw,0.98rem);
-  color:var(--red-deep);font-weight:600;max-width:600px;letter-spacing:0.3px;}
+  color:var(--navy-deep);font-weight:600;max-width:600px;letter-spacing:0.3px;}
 .hero-motto{margin-top:20px;font-size:clamp(1rem,2.1vw,1.2rem);font-family:'Fraunces',serif;font-style:italic;
   font-weight:500;color:var(--ink);opacity:0.85;max-width:560px;}
 .hero-ctas{display:flex;gap:26px;flex-wrap:wrap;justify-content:center;align-items:center;margin-top:36px;}
-.hero-scroll{margin-top:64px;font-family:'JetBrains Mono',monospace;color:var(--red-deep);font-size:0.68rem;
+.hero-scroll{margin-top:64px;font-family:'JetBrains Mono',monospace;color:var(--navy-deep);font-size:0.68rem;
   display:flex;flex-direction:column;align-items:center;gap:8px;letter-spacing:1px;opacity:0.7;}
 .hero-scroll .icon{animation:bob 1.8s infinite ease-in-out;width:16px;height:16px;}
 @keyframes bob{0%,100%{transform:translateY(0);}50%{transform:translateY(7px);}}
@@ -122,21 +122,21 @@ section{position:relative;padding:104px 0;scroll-margin-top:66px;}
 /* ---- intro / que es mpa ---- */
 .intro{display:grid;grid-template-columns:1.15fr 0.85fr;gap:70px;align-items:start;}
 .intro-text p:first-of-type::first-letter{
-  font-family:'Fraunces',serif;font-size:3.6rem;float:left;line-height:0.8;padding:6px 8px 0 0;color:var(--red);font-weight:600;
+  font-family:'Fraunces',serif;font-size:3.6rem;float:left;line-height:0.8;padding:6px 8px 0 0;color:var(--navy);font-weight:600;
 }
 .intro-text p{font-size:1.06rem;margin-top:16px;}
 .intro-side{border-top:1px solid var(--hair);padding-top:24px;}
 .intro-side h3{font-size:1.15rem;margin-bottom:12px;}
 .intro-side p{font-size:0.95rem;opacity:0.75;}
 .stat-row{display:flex;gap:36px;margin-top:34px;flex-wrap:wrap;}
-.stat b{display:block;font-family:'Fraunces',serif;font-size:2.1rem;color:var(--red);font-weight:600;}
+.stat b{display:block;font-family:'Fraunces',serif;font-size:2.1rem;color:var(--navy);font-weight:600;}
 .stat span{font-family:'JetBrains Mono',monospace;font-size:0.7rem;opacity:0.65;text-transform:uppercase;letter-spacing:0.5px;}
 @media (max-width:900px){.intro{grid-template-columns:1fr;gap:40px;}}
 
 /* ---- historia timeline ---- */
 .timeline{border-top:1px solid var(--hair);}
 .tl-row{display:grid;grid-template-columns:110px 1fr;gap:30px;padding:30px 0;border-bottom:1px solid var(--hair);}
-.tl-year{font-family:'Fraunces',serif;font-size:1.5rem;font-weight:600;color:var(--red);}
+.tl-year{font-family:'Fraunces',serif;font-size:1.5rem;font-weight:600;color:var(--navy);}
 .tl-row h3{font-size:1.15rem;margin-bottom:6px;font-weight:600;}
 .tl-row p{opacity:0.72;max-width:600px;font-size:0.95rem;}
 @media (max-width:620px){.tl-row{grid-template-columns:1fr;gap:6px;}}
@@ -164,7 +164,7 @@ section{position:relative;padding:104px 0;scroll-margin-top:66px;}
 .triad{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--hair);}
 .triad-col{padding:30px 34px;border-right:1px solid var(--hair);}
 .triad-col:last-child{border-right:none;}
-.triad-col .num{font-family:'Fraunces',serif;font-size:1.9rem;color:var(--red);font-weight:600;display:block;margin-bottom:10px;}
+.triad-col .num{font-family:'Fraunces',serif;font-size:1.9rem;color:var(--navy);font-weight:600;display:block;margin-bottom:10px;}
 .triad-col .tag{font-family:'JetBrains Mono',monospace;font-size:0.66rem;text-transform:uppercase;color:var(--gold);letter-spacing:1px;display:block;margin-bottom:6px;}
 .triad-col h3{font-size:1.12rem;margin-bottom:10px;font-weight:600;}
 .triad-col p{font-size:0.92rem;opacity:0.72;}
@@ -173,7 +173,7 @@ section{position:relative;padding:104px 0;scroll-margin-top:66px;}
 /* ---- 7 leyes ---- */
 .rules-list{border-top:1px solid var(--hair);}
 .rule-row{display:grid;grid-template-columns:64px 1fr;gap:22px;padding:22px 0;border-bottom:1px solid var(--hair);align-items:flex-start;}
-.rule-num{font-family:'Fraunces',serif;font-size:1.7rem;font-weight:600;color:var(--red);}
+.rule-num{font-family:'Fraunces',serif;font-size:1.7rem;font-weight:600;color:var(--navy);}
 .rule-row h3{font-size:1.08rem;margin-bottom:5px;font-weight:600;}
 .rule-row p{opacity:0.72;max-width:560px;font-size:0.93rem;}
 
@@ -187,7 +187,7 @@ section{position:relative;padding:104px 0;scroll-margin-top:66px;}
 .serv-cta{margin-top:36px;}
 
 /* ---- oracion ---- */
-.prayer-wrap{background:var(--red-deep);color:var(--cream);padding:80px 6vw;text-align:center;}
+.prayer-wrap{background:var(--navy-deep);color:var(--cream);padding:80px 6vw;text-align:center;}
 .prayer-wrap .hero-mark{width:88px;margin:0 auto 24px;filter:none;}
 .prayer-wrap h2{color:var(--white);font-size:clamp(1.7rem,4.2vw,2.6rem);}
 .prayer-wrap p{max-width:600px;margin:16px auto 0;opacity:0.9;font-size:1rem;}
@@ -196,7 +196,7 @@ section{position:relative;padding:104px 0;scroll-margin-top:66px;}
 /* ---- familia / ganamos ---- */
 .gana-list{list-style:none;padding:0;margin:0;border-top:1px solid var(--hair);}
 .gana-list li{display:flex;align-items:center;gap:16px;padding:20px 0;border-bottom:1px solid var(--hair);font-size:1.05rem;font-family:'Fraunces',serif;}
-.gana-list li .icon{width:16px;height:16px;color:var(--red);}
+.gana-list li .icon{width:16px;height:16px;color:var(--navy);}
 
 /* ---- inscripcion ---- */
 .insc-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;}
@@ -208,22 +208,23 @@ section{position:relative;padding:104px 0;scroll-margin-top:66px;}
 /* ---- galeria (minima) ---- */
 .gallery-row{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--hair);border:1px solid var(--hair);}
 .gallery-tile{aspect-ratio:1/1;background:var(--cream);display:flex;align-items:center;justify-content:center;
-  font-family:'JetBrains Mono',monospace;font-size:0.68rem;text-transform:uppercase;letter-spacing:0.5px;color:var(--red);opacity:0.75;text-align:center;padding:16px;}
+  font-family:'JetBrains Mono',monospace;font-size:0.68rem;text-transform:uppercase;letter-spacing:0.5px;color:var(--navy);opacity:0.75;text-align:center;padding:16px;}
 @media (max-width:640px){.gallery-row{grid-template-columns:repeat(1,1fr);}}
 
-/* ---- sedes ---- */
-.sedes-grid{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--hair);}
-.sede-col{padding:28px 30px;border-right:1px solid var(--hair);}
+/* ---- delegaciones ---- */
+.sedes-grid{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--hair);}
+.sede-col{padding:28px 26px;border-right:1px solid var(--hair);}
 .sede-col:last-child{border-right:none;}
-.sede-col h3{font-size:1.2rem;margin-bottom:14px;font-weight:600;}
-.sede-line{font-size:0.9rem;opacity:0.75;margin-bottom:10px;}
+.sede-col h3{font-size:1.15rem;margin-bottom:14px;font-weight:600;}
+.sede-line{font-size:0.88rem;opacity:0.75;margin-bottom:10px;}
 .sede-line b{display:block;font-family:'JetBrains Mono',monospace;font-size:0.62rem;text-transform:uppercase;color:var(--gold);letter-spacing:0.5px;margin-bottom:3px;opacity:1;}
 .sede-links{margin-top:18px;display:flex;flex-direction:column;gap:10px;align-items:flex-start;}
-@media (max-width:860px){.sedes-grid{grid-template-columns:1fr;}.sede-col{border-right:none;border-bottom:1px solid var(--hair);padding:28px 0;}}
+@media (max-width:1024px){.sedes-grid{grid-template-columns:1fr 1fr;}.sede-col:nth-child(2n){border-right:none;}.sede-col{border-bottom:1px solid var(--hair);}}
+@media (max-width:640px){.sedes-grid{grid-template-columns:1fr;}.sede-col{border-right:none;border-bottom:1px solid var(--hair);padding:26px 0;}}
 
 /* ---- himno ---- */
 .himno-verse{font-family:'Fraunces',serif;font-style:italic;font-size:1.15rem;line-height:1.9;color:var(--ink);opacity:0.9;}
-.himno-chorus{margin-top:16px;font-weight:600;color:var(--red);}
+.himno-chorus{margin-top:16px;font-weight:600;color:var(--navy);}
 
 /* ---- FAQ ---- */
 .faq-list{border-top:1px solid var(--hair);}
@@ -231,7 +232,7 @@ section{position:relative;padding:104px 0;scroll-margin-top:66px;}
 .faq-q{padding:22px 0;display:flex;justify-content:space-between;align-items:center;cursor:pointer;
   font-family:'Fraunces',serif;font-weight:600;font-size:1.02rem;gap:16px;}
 .faq-toggle{position:relative;width:14px;height:14px;flex:none;}
-.faq-toggle::before,.faq-toggle::after{content:"";position:absolute;background:var(--red);transition:transform 0.25s ease;}
+.faq-toggle::before,.faq-toggle::after{content:"";position:absolute;background:var(--navy);transition:transform 0.25s ease;}
 .faq-toggle::before{top:50%;left:0;width:100%;height:1.5px;transform:translateY(-50%);}
 .faq-toggle::after{left:50%;top:0;height:100%;width:1.5px;transform:translateX(-50%);}
 .faq-item.open .faq-toggle::after{transform:translateX(-50%) rotate(90deg);opacity:0;}
@@ -290,7 +291,7 @@ footer .credit{margin-top:14px;font-size:0.64rem;opacity:0.55;}
     <a href="#mision">Misión</a>
     <a href="#leyes">Las 7 Leyes</a>
     <a href="#servidores">Servidores</a>
-    <a href="#sedes">Sedes</a>
+    <a href="#delegaciones">Delegaciones</a>
     <a href="#faq">Preguntas</a>
   </div>
   <a class="nav-cta" href="#unete">Únete</a>
@@ -306,7 +307,7 @@ footer .credit{margin-top:14px;font-size:0.64rem;opacity:0.55;}
   <p class="hero-motto">"Unidos todos... para formar un Mundo Mejor"</p>
   <div class="hero-ctas">
     <a class="btn" href="#unete">Quiero conocer MPA</a>
-    <a class="btn ghost" href="#sedes">Ver nuestras sedes</a>
+    <a class="btn ghost" href="#delegaciones">Ver nuestras delegaciones</a>
   </div>
   <div class="hero-scroll">DESLIZA <svg class="icon"><use href="#i-chevron"></use></svg></div>
 </header>
@@ -322,7 +323,7 @@ footer .credit{margin-top:14px;font-size:0.64rem;opacity:0.55;}
       <span class="eyebrow"><svg class="icon"><use href="#i-cross"></use></svg> Quiénes somos</span>
       <h2 style="margin-top:12px;">¿Qué es MPA?</h2>
       <p>El Movimiento Pandillas de la Amistad es un movimiento de la Iglesia Católica cuyo fin es evangelizar a niños, niñas y adolescentes por medio de niños, niñas y adolescentes. Aquí "pandilla" no significa lo que la calle le enseñó a significar — significa un grupo de amigos que se cuida, que ora junto y que crece en la fe en comunidad.</p>
-      <p>MPA está conformado por niños, niñas y adolescentes entre 10 y 16 años, acompañados en todo momento por jóvenes y adultos que sirven como guías y formadores responsables.</p>
+      <p>MPA está conformado por niños, niñas y adolescentes entre 10 y 16 años, acompañados en todo momento por Pamis — jóvenes de 17 a 21 años — y por Tíos, matrimonios católicos que sirven como guías y formadores responsables.</p>
       <div class="stat-row">
         <div class="stat"><b class="count" data-target="53">0</b><span>Años de historia</span></div>
         <div class="stat"><b class="count" data-target="3">0</b><span>Países</span></div>
@@ -332,7 +333,8 @@ footer .credit{margin-top:14px;font-size:0.64rem;opacity:0.55;}
     <div class="intro-side">
       <span class="eyebrow"><svg class="icon"><use href="#i-cross"></use></svg> Reconocimiento oficial</span>
       <h3>Un movimiento reconocido por la Iglesia</h3>
-      <p>MPA es reconocido por las Diócesis de México y por la Comisión Episcopal para el Apostolado de los Laicos (C.E.A.L.) — el único movimiento de niños, niñas y adolescentes reconocido por esta comisión. En Guatemala, es reconocido por la Vicaría de Movimientos de la Arquidiócesis de Santiago de Guatemala.</p>
+      <p>MPA es reconocido por las Diócesis de México y por la Comisión Episcopal para el Apostolado de los Laicos (C.E.A.L.) — el único movimiento de niños, niñas y adolescentes reconocido por esta comisión.</p>
+      <p>En Guatemala, es reconocido por la Vicaría de Movimientos Carlo Acutis de la Arquidiócesis de Santiago de Guatemala.</p>
     </div>
   </div>
 </section>
@@ -355,7 +357,7 @@ footer .credit{margin-top:14px;font-size:0.64rem;opacity:0.55;}
       </div>
       <div class="tl-row">
         <div class="tl-year">2017</div>
-        <div><h3>Sede Central Guatemala</h3><p>Se establece la Sede Central en la Parroquia La Villa de Guadalupe, Zona 10, desde donde opera el Secretariado Diocesano.</p></div>
+        <div><h3>Delegación La Villa de Guadalupe</h3><p>Se establece la delegación La Villa de Guadalupe en la Parroquia Nuestra Señora de Guadalupe, Zona 10, desde donde opera hoy el Diocesano MPA Guatemala.</p></div>
       </div>
       <div class="tl-row">
         <div class="tl-year">Hoy</div>
@@ -371,14 +373,14 @@ footer .credit{margin-top:14px;font-size:0.64rem;opacity:0.55;}
     <div class="section-head left reveal">
       <span class="eyebrow"><svg class="icon"><use href="#i-cross"></use></svg> Nuestro compromiso</span>
       <h2>La seguridad de tu hijo o hija es primero</h2>
-      <p>Sabemos que confiar a tu hijo o hija a un grupo nuevo no es una decisión pequeña. MPA opera bajo reglas claras de acompañamiento, coordinadas con la parroquia de cada sede.</p>
+      <p>Sabemos que confiar a tu hijo o hija a un grupo nuevo no es una decisión pequeña. MPA opera bajo reglas claras de acompañamiento, coordinadas con la parroquia de cada delegación.</p>
     </div>
     <div class="equipo-list reveal">
       <div class="equipo-row"><h3>Acompañamiento constante</h3><p>Ningún niño, niña o adolescente permanece nunca a solas con un solo adulto — siempre hay más de un servidor presente en cada actividad.</p></div>
-      <div class="equipo-row"><h3>Servidores conocidos por la parroquia</h3><p>Los Tíos y coordinadores son personas conocidas dentro de la comunidad parroquial de cada sede, no voluntarios externos anónimos.</p></div>
+      <div class="equipo-row"><h3>Servidores conocidos por la parroquia</h3><p>Los Tíos (matrimonios católicos) y coordinadores son personas conocidas dentro de la comunidad parroquial de cada delegación, no voluntarios externos anónimos.</p></div>
       <div class="equipo-row"><h3>Resguardo nocturno</h3><p>Durante los retiros, el equipo de Tíos Ángeles vela por la seguridad de la casa de retiro durante toda la noche.</p></div>
-      <div class="equipo-row"><h3>Respaldo eclesial</h3><p>MPA opera bajo la coordinación de un Sacerdote Asesor y de la Vicaría de Movimientos de la Arquidiócesis de Santiago de Guatemala.</p></div>
-      <div class="equipo-row"><h3>Un canal siempre abierto</h3><p>Cualquier padre o madre puede comunicarse directamente con el coordinador de su sede ante cualquier pregunta o inquietud, en cualquier momento.</p></div>
+      <div class="equipo-row"><h3>Respaldo eclesial</h3><p>Cada delegación cuenta con el acompañamiento del Párroco o un Sacerdote de su parroquia, dentro de la estructura del Diocesano MPA Guatemala y la Vicaría de Movimientos Carlo Acutis de la Arquidiócesis de Santiago de Guatemala.</p></div>
+      <div class="equipo-row"><h3>Un canal siempre abierto</h3><p>Cualquier padre o madre puede comunicarse directamente con el coordinador de su delegación ante cualquier pregunta o inquietud, en cualquier momento.</p></div>
     </div>
   </div>
 </section>
@@ -399,7 +401,7 @@ footer .credit{margin-top:14px;font-size:0.64rem;opacity:0.55;}
       <div class="mv-col">
         <span class="eyebrow">Objetivo</span>
         <h3>Proporcionar una experiencia de vida espiritual cristiana.</h3>
-        <p>Buscamos divertir, hacer niños y niñas más sociables, humildes y caritativos, y que se enamoren de Dios cada día.</p>
+        <p>Buscamos divertir, hacer niños y niñas más sociables, humildes y caritativos, y que se enamoren de Dios cada día, a través de talleres semanales de formación y espiritualidad fundados en la doctrina de nuestra Iglesia católica.</p>
       </div>
     </div>
   </div>
@@ -510,7 +512,13 @@ footer .credit{margin-top:14px;font-size:0.64rem;opacity:0.55;}
       <span class="eyebrow"><svg class="icon"><use href="#i-cross"></use></svg> Sirve con nosotros</span>
       <h2>Equipos de Servicio</h2>
     </div>
-    <p class="equipo-intro reveal">Cada retiro se sostiene gracias a servidores voluntarios. Los <b>Pamis</b> son jóvenes de 17 a 21 años que orientan a los niños en sus charlas y talleres; los <b>Tíos</b> son adultos del movimiento que asesoran a los pamis y acompañan a los niños con la cercanía y confianza de un tío. Además, hay equipos específicos para cada retiro:</p>
+    <p class="equipo-intro reveal">MPA se sostiene gracias a tres tipos de servidores voluntarios:</p>
+    <ul class="gana-list reveal" style="margin-bottom:36px;">
+      <li><svg class="icon"><use href="#i-cross"></use></svg> Pamis — jóvenes de 17 a 21 años que orientan a los niños en sus charlas y talleres</li>
+      <li><svg class="icon"><use href="#i-cross"></use></svg> Tíos — matrimonios católicos que asesoran a los pamis y acompañan con la cercanía de un tío</li>
+      <li><svg class="icon"><use href="#i-cross"></use></svg> Sacerdote — el Párroco o un Sacerdote de la parroquia de cada delegación</li>
+    </ul>
+    <p class="equipo-intro reveal">Además, cada retiro cuenta con equipos específicos:</p>
     <div class="equipo-list reveal">
       <div class="equipo-row"><h3>Oración</h3><p>Ora e intercede por los retiros, los servidores y por quienes viven los retiros.</p></div>
       <div class="equipo-row"><h3>Felicitaciones (Feli)</h3><p>Adorna, ordena y distribuye las cartas que llegan para los participantes.</p></div>
@@ -563,7 +571,7 @@ footer .credit{margin-top:14px;font-size:0.64rem;opacity:0.55;}
     <div class="insc-grid reveal">
       <div class="insc-col">
         <h3>Solicitud de participación</h3>
-        <p>La inscripción se hace por medio de una Solicitud de Participación, de forma electrónica (formulario) o escrita. Escríbenos a la sede más cercana y te la compartimos.</p>
+        <p>La inscripción se hace por medio de una Solicitud de Participación, de forma electrónica (formulario) o escrita. Escríbenos a la delegación más cercana y te la compartimos.</p>
       </div>
       <div class="insc-col">
         <h3>Apoyo disponible</h3>
@@ -589,19 +597,19 @@ footer .credit{margin-top:14px;font-size:0.64rem;opacity:0.55;}
   </div>
 </section>
 
-<!-- SEDES -->
-<section id="sedes">
+<!-- DELEGACIONES -->
+<section id="delegaciones">
   <div class="container">
     <div class="section-head left reveal">
       <span class="eyebrow"><svg class="icon"><use href="#i-cross"></use></svg> Encuéntranos</span>
       <h2>Nuestras Delegaciones</h2>
-      <p>MPA se reúne en tres puntos de Guatemala. Escoge la sede más cercana a ti.</p>
+      <p>MPA se reúne en cuatro puntos de Guatemala. Escoge la delegación más cercana a ti.</p>
     </div>
     <div class="sedes-grid reveal">
       <div class="sede-col">
-        <h3>Villa Nueva</h3>
-        <p class="sede-line"><b>Parroquia</b>Inmaculada Concepción, Catalina, Villa Nueva</p>
-        <p class="sede-line"><b>Horario</b>Por confirmar</p>
+        <h3>Catalina, Villa Nueva</h3>
+        <p class="sede-line"><b>Iglesia</b>Sagrado Corazón de Jesús, Catalina, Villa Nueva (Parroquia Inmaculada Concepción, Villa Nueva)</p>
+        <p class="sede-line"><b>Horario</b>Sábados, 9:30 a 11:00 am</p>
         <p class="sede-line"><b>Coordinador</b>Por confirmar</p>
         <div class="sede-links">
           <a class="text-link" href="https://wa.me/50200000000" target="_blank" rel="noopener">WhatsApp</a>
@@ -611,7 +619,7 @@ footer .credit{margin-top:14px;font-size:0.64rem;opacity:0.55;}
       <div class="sede-col">
         <h3>San Pedro Nolasco</h3>
         <p class="sede-line"><b>Parroquia</b>San Pedro Nolasco, San Cristóbal</p>
-        <p class="sede-line"><b>Horario</b>Por confirmar</p>
+        <p class="sede-line"><b>Horario</b>Sábados, 9:30 a 11:00 am</p>
         <p class="sede-line"><b>Coordinador</b>Por confirmar</p>
         <div class="sede-links">
           <a class="text-link" href="https://wa.me/50200000000" target="_blank" rel="noopener">WhatsApp</a>
@@ -620,7 +628,7 @@ footer .credit{margin-top:14px;font-size:0.64rem;opacity:0.55;}
       </div>
       <div class="sede-col">
         <h3>La Villa de Guadalupe</h3>
-        <p class="sede-line"><b>Parroquia</b>Zona 10 — Secretariado Diocesano, Sede Central</p>
+        <p class="sede-line"><b>Parroquia</b>Nuestra Señora de Guadalupe, Zona 10</p>
         <p class="sede-line"><b>Talleres</b>Sábados, 9:00 a 11:30 am, salón parroquial</p>
         <p class="sede-line"><b>Misa dominical</b>10:00 am</p>
         <div class="sede-links">
@@ -629,7 +637,33 @@ footer .credit{margin-top:14px;font-size:0.64rem;opacity:0.55;}
           <a class="text-link" href="#" target="_blank" rel="noopener">Facebook</a>
         </div>
       </div>
+      <div class="sede-col">
+        <h3>Jalapa</h3>
+        <p class="sede-line"><b>Parroquia</b>Catedral de Nuestra Señora de la Expectación, Zona 1, Jalapa</p>
+        <p class="sede-line"><b>Horario</b>Domingo, 13:00 a 15:00 horas</p>
+        <p class="sede-line"><b>Misa dominical</b>10:00 am</p>
+        <div class="sede-links">
+          <a class="text-link" href="https://wa.me/50200000000" target="_blank" rel="noopener">WhatsApp</a>
+          <a class="text-link" href="#" target="_blank" rel="noopener">Instagram</a>
+        </div>
+      </div>
     </div>
+  </div>
+</section>
+
+<!-- JERARQUIA -->
+<section id="jerarquia" class="bg-white">
+  <div class="container">
+    <div class="section-head left reveal">
+      <span class="eyebrow"><svg class="icon"><use href="#i-cross"></use></svg> Cómo estamos organizados</span>
+      <h2>Estructura de MPA Guatemala</h2>
+    </div>
+    <div class="equipo-list reveal">
+      <div class="equipo-row"><h3>SECNAL México</h3><p>Secretariado Nacional — la sede mundial del movimiento, en Toluca, México.</p></div>
+      <div class="equipo-row"><h3>Diocesano MPA Guatemala</h3><p>Coordina todas las delegaciones del país, bajo la Vicaría de Movimientos Carlo Acutis de la Arquidiócesis de Santiago de Guatemala.</p></div>
+      <div class="equipo-row"><h3>Delegaciones</h3><p>La Villa de Guadalupe (Zona 10), San Pedro Nolasco (San Cristóbal), Catalina (Villa Nueva) y Jalapa.</p></div>
+    </div>
+    <p class="reveal" style="max-width:680px;margin-top:26px;font-size:0.96rem;opacity:0.75;">Cada delegación es guiada por un Secretariado Parroquial formado por los propios niños y jóvenes (Presidente, Secretario, Tesorero, y las áreas de Liturgia, Pre-Pandilla y Post-Pandilla), acompañado por sus asesores: Pamis, una pareja de Tíos y un Sacerdote de la parroquia.</p>
   </div>
 </section>
 
@@ -658,7 +692,7 @@ footer .credit{margin-top:14px;font-size:0.64rem;opacity:0.55;}
     <div class="faq-list reveal">
       <div class="faq-item">
         <div class="faq-q">¿Es seguro para mi hijo o hija? <span class="faq-toggle"></span></div>
-        <div class="faq-a"><p>Todas nuestras actividades tienen servidores adultos responsables presentes en todo momento (Tíos y Tíos Ángeles), y trabajamos en coordinación con la parroquia de cada sede.</p></div>
+        <div class="faq-a"><p>Todas nuestras actividades tienen servidores adultos responsables presentes en todo momento (Tíos y Tíos Ángeles), y trabajamos en coordinación con la parroquia de cada delegación.</p></div>
       </div>
       <div class="faq-item">
         <div class="faq-q">¿Cuánto cuesta participar? <span class="faq-toggle"></span></div>
@@ -666,7 +700,7 @@ footer .credit{margin-top:14px;font-size:0.64rem;opacity:0.55;}
       </div>
       <div class="faq-item">
         <div class="faq-q">¿Qué días y horarios se reúnen? <span class="faq-toggle"></span></div>
-        <div class="faq-a"><p>Cada delegación tiene su propio horario. En la Sede Central (La Villa, Z.10) los talleres son los sábados de 9:00 a 11:30 am. Para las demás sedes, escríbenos y te confirmamos.</p></div>
+        <div class="faq-a"><p>Catalina (Villa Nueva) y San Pedro Nolasco (San Cristóbal) se reúnen los sábados de 9:30 a 11:00 am. La Villa de Guadalupe (Zona 10) tiene talleres los sábados de 9:00 a 11:30 am. Jalapa se reúne los domingos de 13:00 a 15:00 horas.</p></div>
       </div>
       <div class="faq-item">
         <div class="faq-q">¿Desde qué edad pueden participar? <span class="faq-toggle"></span></div>
@@ -674,7 +708,7 @@ footer .credit{margin-top:14px;font-size:0.64rem;opacity:0.55;}
       </div>
       <div class="faq-item">
         <div class="faq-q">¿Cómo puedo ser servidor voluntario? <span class="faq-toggle"></span></div>
-        <div class="faq-a"><p>Con mucho gusto. Escríbenos por WhatsApp a la sede de tu interés y te contamos cómo integrarte a alguno de nuestros equipos de servicio.</p></div>
+        <div class="faq-a"><p>Con mucho gusto. Escríbenos por WhatsApp a la delegación de tu interés y te contamos cómo integrarte a alguno de nuestros equipos de servicio.</p></div>
       </div>
     </div>
   </div>
@@ -685,14 +719,15 @@ footer .credit{margin-top:14px;font-size:0.64rem;opacity:0.55;}
   <div class="unete-wrap reveal">
     <span class="eyebrow"><svg class="icon"><use href="#i-cross"></use></svg> Da el primer paso</span>
     <h2>Únete a MPA</h2>
-    <p>No buscamos que nos des algo — buscamos que tú y tu familia conozcan a Dios. Escríbenos a la sede más cercana y te esperamos con los brazos abiertos.</p>
+    <p>No buscamos que nos des algo — buscamos que tú y tu familia conozcan a Dios. Escríbenos a la delegación más cercana y te esperamos con los brazos abiertos.</p>
     <div class="unete-links">
-      <a class="text-link on-dark" href="https://wa.me/50200000000" target="_blank" rel="noopener">WhatsApp Villa Nueva</a>
+      <a class="text-link on-dark" href="https://wa.me/50200000000" target="_blank" rel="noopener">WhatsApp Catalina, Villa Nueva</a>
       <a class="text-link on-dark" href="https://wa.me/50200000000" target="_blank" rel="noopener">WhatsApp San Cristóbal</a>
-      <a class="btn gold" href="https://wa.me/50236830165" target="_blank" rel="noopener">WhatsApp Zona 10</a>
+      <a class="text-link on-dark" href="https://wa.me/50200000000" target="_blank" rel="noopener">WhatsApp Jalapa</a>
+      <a class="btn gold" href="https://wa.me/50236830165" target="_blank" rel="noopener">WhatsApp La Villa de Guadalupe</a>
       <a class="text-link on-dark" href="https://www.instagram.com/pandillaslavillagt/" target="_blank" rel="noopener">@pandillaslavillagt</a>
     </div>
-    <div class="unete-contact">gt.mpa.lavilla@gmail.com · Sede Central La Villa</div>
+    <div class="unete-contact">gt.mpa.lavilla@gmail.com · Delegación La Villa de Guadalupe</div>
   </div>
 </section>
 
@@ -752,8 +787,8 @@ const cio = new IntersectionObserver((entries) => {
 }, { threshold: 0.5 });
 document.querySelectorAll('.count').forEach(el => cio.observe(el));
 
-/* fondo tipo vitral: transiciona suavemente por los 7 colores del logo al hacer scroll */
-const stops = ['#F4E2DD','#F6E8D6','#F7EFD3','#E7EFDF','#DFEBEC','#E0E6F0','#E9E1EE'];
+/* fondo: transición casi imperceptible por los 7 colores del logo al hacer scroll */
+const stops = ['#FCF5F3','#FDF8F1','#FEFBF0','#F6FBF5','#F1F9FA','#F2F5FB','#F8F4FB'];
 function hex2rgb(h){h=h.replace('#','');return [parseInt(h.substr(0,2),16),parseInt(h.substr(2,2),16),parseInt(h.substr(4,2),16)];}
 const stopsRgb = stops.map(hex2rgb);
 let ticking = false;
